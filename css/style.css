@@ -1,0 +1,134 @@
+/* ========== BASE STYLING ========== */
+body {
+    background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
+    color: #f5f5f5;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+h1, h2, h3, h4 {
+    color: #ffffff;
+    margin-bottom: 0.4rem;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+}
+
+/* ========== SIDEBAR ========== */
+.sidebar-title {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #00c6ff; /* changed accent */
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* ========== CARDS ========== */
+.card {
+    background: rgba(25, 25, 25, 0.85);
+    border-radius: 14px;
+    padding: 1rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease-in-out;
+    height: 130px;
+    font-size: 0.85rem;
+    border: 1px solid rgba(0, 198, 255, 0.3);
+}
+
+.card:hover {
+    transform: translateY(-6px) scale(1.05);
+    background: rgba(35, 35, 35, 0.9);
+    box-shadow: 0 6px 22px rgba(0,198,255,0.5);
+}
+
+.card strong {
+    font-size: 0.9rem;
+    color: #00c6ff;
+}
+
+/* ========== FILTER LABELS ========== */
+.filter-label {
+    font-weight: 600;
+    color: #8e2de2; /* purple accent */
+    font-size: 0.9rem;
+    margin-top: 0.6rem;
+    margin-bottom: 0.2rem;
+    letter-spacing: 0.5px;
+}
+
+/* ========== RADIO BUTTONS ========== */
+.stRadio > div {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-top: 0.3rem;
+    margin-bottom: 0.6rem;
+}
+
+.stRadio label {
+    background: rgba(30, 30, 30, 0.8);
+    padding: 0.4rem 0.9rem;
+    border-radius: 14px;
+    cursor: pointer;
+    color: white;
+    font-size: 0.75rem;
+    border: 1px solid rgba(255,255,255,0.1);
+    transition: all 0.3s ease-in-out;
+}
+
+.stRadio input:checked + label {
+    background: linear-gradient(135deg, #00c6ff, #8e2de2);
+    color: white;
+    box-shadow: 0 0 10px rgba(0,198,255,0.6);
+}
+
+/* ========== BUTTONS ========== */
+button {
+    background: linear-gradient(135deg, #e50914, #8e2de2) !important;
+    color: white !important;
+    padding: 0.5rem 1.2rem !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-size: 0.85rem !important;
+    font-weight: bold !important;
+    margin-top: 0.4rem;
+    transition: all 0.3s ease-in-out !important;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #ff3d3d, #00c6ff) !important;
+    box-shadow: 0 0 15px rgba(255, 61, 61, 0.7);
+    transform: scale(1.07);
+}
+
+/* ========== SCROLLBAR ========== */
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #00c6ff, #8e2de2);
+    border-radius: 10px;
+}
+
+/* ========== Trending Sec ========== */
+.trending-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 22px;
+    margin-top: 22px;
+}
+
+.genre-card {
+    background: linear-gradient(145deg, #1e1e1e, #292929);
+    padding: 18px;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0, 198, 255, 0.15);
+    color: white;
+    transition: all 0.3s;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.genre-card:hover {
+    transform: scale(1.07);
+    box-shadow: 0 6px 24px rgba(142, 45, 226, 0.5);
+}
